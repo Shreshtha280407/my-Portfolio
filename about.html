@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Me</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #081c29;
+  font-family: Arial;
+  overflow-x: hidden;
+}
+
+h1 {
+  color: aqua;
+  text-align: center;
+  font-size: 50px;
+  transition: transform 0.5s ease-in-out;
+  padding-top: 40px;
+  margin-bottom: 40px;
+}
+
+h1:hover {
+  transform: scale(1.05);
+  text-shadow: 0 0 1rem aqua;
+  cursor: pointer;
+}
+
+.profile-container {
+  display: flex;
+  justify-content: center;
+  margin: 40px 0;
+}
+
+.pfp {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 5px solid aqua;
+  box-shadow: 0 0 2rem aqua,
+              inset 0 0 1rem aqua;
+  transition: transform 0.5s ease-in-out;
+  position: relative;
+  background: #0a2332;
+}
+
+.pfp:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 3rem aqua,
+              inset 0 0 1.5rem aqua;
+}
+
+.pfp img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.About {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 40px;
+  flex-wrap: wrap;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.About p {
+  flex: 1;
+  min-width: 250px;
+  background-color: #081c29;
+  color: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  line-height: 1.6;
+  border: 2px solid aqua;
+  font-size: 22px;
+  transition: transform 0.5s ease-in-out;
+}
+
+.About p:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+  box-shadow: 0 0 1.5rem aqua;
+}
+@media (max-width: 1024px) {
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  .pfp {
+    width: 220px;
+    height: 220px;
+  }
+
+  .About {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 40px 25px;
+  }
+
+  .About p {
+    max-width: 85%;
+    font-size: 1.1rem;
+  }
+}
+@media (max-width: 767px) {
+  h1 {
+    font-size: 2rem;
+    padding-top: 20px;
+    margin-bottom: 20px;
+  }
+
+  .pfp {
+    width: 180px;
+    height: 180px;
+    border: 3px solid aqua;
+  }
+
+  .About {
+    flex-direction: column;
+    padding: 30px 15px;
+    gap: 15px;
+  }
+
+  .About p {
+    width: 100%;
+    font-size: 0.95rem;
+    padding: 20px;
+    line-height: 1.6;
+    text-align: center;
+  }
+}
+</style>
+</head>
+<body>
+  <header>
+    <h1>ABOUT ME</h1>
+    
+    <div class="profile-container">
+      <div class="pfp">
+        <img src="profile3.jpeg" alt="Shreshtha Profile Picture">
+      </div>
+    </div>
+
+    <div class="About">
+      <p>
+        Hi! I'm Shreshtha, a passionate and curious Computer Science student who loves to learn, create, and innovate. I enjoy exploring new technologies and turning ideas into reality through design and code.
+      </p>
+      <p>
+        Beyond academics, I'm someone who believes in the power of creativity and communication. I have a flair for public speaking and classical performances, which have helped me build confidence and express myself better. I also have a strong sense of color and aesthetics, which reflects in the way I design and present my projects.
+      </p>
+      <p>
+        I'm constantly driven by the desire to learn new things, solve problems, and build something meaningful. Whether it's developing a project, designing a user interface, or collaborating with others, I always aim to bring both creativity and logic together.
+      </p>
+    </div>
+  </header>
+</body>
+</html>

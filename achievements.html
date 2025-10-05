@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Achievements</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <style>
+    body {
+  background-color: #081c29;
+  color: #fff;
+  font-family: arial;
+  margin: 0;
+  padding: 40px;
+  text-align: center;
+}
+
+h2 {
+  color: aqua;
+  font-size: 54px;
+  margin-bottom: 10px;
+  
+  text-shadow: 0 0 10px aqua;
+}
+
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+
+.achievement img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 0 1.5rem aqua;
+  transition: transform 0.45s ease-in-out, box-shadow 0.45s ease-in-out;
+  border:solid #fff;
+}
+
+
+.achievement img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 1.5rem aqua;
+  cursor: pointer;
+}
+
+
+
+
+.contact {
+  margin-top: 60px;
+  padding: 50px 20px;
+  background:#081c29;
+  border-top: 2px solid rgba(0, 255, 255, 0.3);
+  text-align: center;
+}
+
+.contact h2 {
+  color: aqua;
+  font-size: 2rem;
+  margin-bottom: 25px;
+  letter-spacing: 2px;
+  text-shadow: 0 0 10px aqua;
+  transition: transform 0.45s ease-in-out aqua;
+}
+h2:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+
+}
+
+.contact-info p {
+  color: #fff;
+  font-size: 1.1rem;
+  margin: 12px 0;
+  transition: color 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.contact-info p i {
+  color: #fff;
+  margin-right: 10px;
+  text-shadow: 0 0 10px aqua;
+}
+
+.contact-info a {
+  color: #a080ff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.contact-info a:hover {
+  color: aqua;
+  text-shadow: 0 0 10px rgba(0, 255, 255, 0.7);
+}
+
+.contact-info p:hover {
+  transform: scale(1.05);
+  color: aqua;
+}
+
+
+
+@media (min-width: 1200px) {
+      .achievements-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+      h2 {
+        font-size: 3.5rem;
+      }
+    }
+
+    
+    @media (max-width: 1024px) {
+      h2 {
+        font-size: 2.8rem;
+      }
+      .achievements-grid {
+        gap: 30px;
+      }
+      .achievement img {
+        max-width: 300px;
+      }
+      .contact h2 {
+        font-size: 2.2rem;
+      }
+      .contact-info p {
+        font-size: 1.1rem;
+      }
+    }
+
+    
+    @media (max-width: 768px) {
+      h2 {
+        font-size: 2rem;
+        margin-bottom: 15px;
+      }
+
+      .achievements {
+        padding: 20px 10px;
+      }
+
+      .achievements-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+      }
+
+      .achievement img {
+        max-width: 90%;
+      }
+
+      .contact {
+        padding: 40px 10px;
+        margin-top: 40px;
+      }
+
+      .contact h2 {
+        font-size: 1.8rem;
+        margin-bottom: 20px;
+      }
+
+      .contact-info {
+        text-align: center;
+      }
+
+      .contact-info p {
+        font-size: 1rem;
+        justify-content: center;
+      }
+
+      .contact-info i {
+        font-size: 1rem;
+      }
+    }
+
+
+  </style>
+</head>
+<body>
+  <section class="achievements">
+    <h2>MY ACHIEVEMENTS</h2>
+
+    <div class="achievements-grid">
+      <div class="achievement">
+        <img src="achievement1.jpeg" alt="Achievement 1">
+      </div>
+      <div class="achievement">
+        <img src="achievement2.jpeg" alt="Achievement 2">
+      </div>
+      <div class="achievement">
+        <img src="achievement3.jpeg" alt="Achievement 3">
+      </div>
+      <div class="achievement">
+        <img src="achievement4.jpeg" alt="Achievement 4">
+      </div>
+    </div>
+    
+
+    
+    
+<section class="contact">
+  <h2>CONTACT ME</h2>
+  <div class="contact-info">
+    <p><i class="fa-solid fa-envelope"></i> shreshtha.25bcs10365@scaler.com</p>
+    
+    <p>
+      <i class="fa-brands fa-linkedin"></i>
+      <a href="https://www.linkedin.com/in/shreshtha-672175369/" target="_blank">
+        linkedin.com/in/shreshtha-672175369
+      </a>
+    </p>
+    
+    <p><i class="fa-solid fa-phone"></i> +91 92168 99369</p>
+    
+    <p>
+      <i class="fa-brands fa-github"></i>
+      <a href="https://github.com/Shreshtha280407" target="_blank">
+        github.com/Shreshtha280407
+      </a>
+    </p>
+  </div>
+</section>
+
+
+
+
+  </section>
+</body>
+</html>

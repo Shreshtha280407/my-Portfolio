@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    
+
+    body {
+  background-color: #081c29;
+  color: #bbb;
+  font-family: Arial, sans-serif;
+}
+
+.heading {
+  text-align: center;
+  font-size: 50px;
+  letter-spacing: 2px;
+  margin-bottom: 40px;
+  font: arial;
+  color: #fff;
+  transition: transform 0.5s ease-in-out;
+  color: aqua;
+}
+.heading:hover{
+  transform: scale(1.05);
+  box-shadow: 0 0 1rem aqua;
+  cursor: pointer;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 50px;
+  justify-items: center;
+  align-items: start;
+  width: 100%;
+  margin: auto;
+}
+
+.project-item {
+  text-align: center;
+  width: 100%;
+  max-width: 500px;
+  box-shadow:0 0 1rem aqua;
+  border-radius: 10px;
+  transition: transform 0.5s ease-in-out;
+
+}
+.project-item:hover{
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+video {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 212, 255, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+video:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(0, 212, 255, 0.8);
+}
+
+h1 {
+  font-size: 38px;
+  color: aqua;
+  margin-top: 25px;
+ 
+
+}
+h1:hover{
+  
+  cursor: pointer;
+}
+
+p {
+  font-size: 26px;
+  line-height: 1.7;
+  margin-top: 10px;
+  color: #ccc;
+  padding: 8px;
+}
+.des1{
+  font-size: 26px;
+  line-height: 1.7;
+  margin-top: 10px;
+  color: #ccc;
+  padding:8px;
+
+}
+.head2{
+  font-size: 38px;
+  color: aqua;
+  margin-top: 25px;
+
+}
+.project1-item{
+  text-align: center;
+  width: 100%;
+  max-width: 500px;
+  
+  box-shadow:0 0 1rem aqua;
+  border-radius: 10px;
+  transition: transform 0.5s ease-in-out;
+
+}
+.project1-item:hover{
+  transform: scale(1.05);
+}
+
+
+
+ @media (min-width: 1200px) {
+      .heading {
+        font-size: 3.5rem;
+      }
+
+      h1, .head2 {
+        font-size: 2.2rem;
+      }
+
+      p, .des1 {
+        font-size: 1.2rem;
+      }
+    }
+
+    
+    @media (max-width: 1024px) {
+      .heading {
+        font-size: 2.5rem;
+      }
+
+      .projects {
+        gap: 30px;
+        padding: 0 15px;
+      }
+
+      .project-item,
+      .project1-item {
+        max-width: 420px;
+      }
+
+      h1, .head2 {
+        font-size: 1.8rem;
+      }
+
+      p, .des1 {
+        font-size: 1rem;
+      }
+    }
+
+    
+    @media (max-width: 767px) {
+      .heading {
+        font-size: 2rem;
+        margin-bottom: 25px;
+      }
+
+      .projects {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 0 10px;
+      }
+
+      .project-item,
+      .project1-item {
+        max-width: 95%;
+        padding: 10px;
+      }
+
+      h1, .head2 {
+        font-size: 1.5rem;
+      }
+
+      p, .des1 {
+        font-size: 0.95rem;
+        line-height: 1.6;
+        text-align: center;
+        padding: 8px;
+      }
+
+      video {
+        max-width: 100%;
+      }
+    }
+
+
+  </style>
+</head>
+
+<body>
+    <header>
+  <p class="heading">PROJECTS</p>
+
+  <div class="projects">
+    <div class="project-item">
+    
+    <video controls>
+      <source src="video1.webm" type="video/mp4">
+      
+    </video>
+    <h1>VIDEO GAME HUNT</h1>
+    
+     <p class="des"> 
+      A dynamic web app that lets users search, explore, and discover video games using live API data. 
+      Built with HTML, CSS, and JavaScript, it features a modern UI, search filters, and responsive design for a smooth browsing experience.
+    </p>
+    </div>
+
+
+    <div class="project1-item">
+    <video controls>
+      <source src="video2.webm" type="video/mp4">
+      </video>
+      <h1 class="head2">FERRIS WHEEL</h1>
+      <p class="des1">A creative animation project that simulates a rotating Ferris wheel using HTML, CSS. It demonstrates precise positioning, smooth motion effects, and interactive visual design through CSS transforms and animations.</p>
+      
+    
+  </div>
+  </div>
+  
+</header>
+</head>
+
+   
+    
+</body>
+</html>
